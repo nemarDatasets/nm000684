@@ -1,0 +1,18 @@
+{
+ "id": "osf_n4jqc",
+ "cid": "osf:n4jqc",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "10.39",
+ "participants": "19",
+ "format": "snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.07",
+ "n_files": "2",
+ "bids_compliant": "partial",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/n4jqc",
+ "title": "fNIRS hyperscanning: Finger and foot tapping dataset"
+}

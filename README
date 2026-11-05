@@ -1,4 +1,4 @@
-# fNIRS hyperscanning: Finger and foot tapping dataset
+# fNIRS hyperscanning during finger and foot tapping (Shadaydeh et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -57,3 +57,10 @@ fNIRS dataset for "Directionality of Interpersonal Neural Influence in Functiona
 - The source README describes 10 dyads (20 participants), but the release contains 19 recordings: partner b of dyad 07 (sub-07b) is not included..
 - The paper reports 11 dyads (22 participants); the source README describes 10 dyads for this release..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_n4jqc/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.1111_ejn.70252.pdf: open-access PDF of the paper (CC-BY).

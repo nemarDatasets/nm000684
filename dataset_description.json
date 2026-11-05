@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS hyperscanning: Finger and foot tapping dataset",
+  "Name": "fNIRS hyperscanning during finger and foot tapping (Shadaydeh et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

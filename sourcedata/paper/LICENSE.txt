@@ -1,0 +1,9 @@
+Paper: Directionality of Interpersonal Neural Influence in Functional Near‐Infrared Spectroscopy Hyperscanning: Feasibility of Information–Theoretic Causality Analysis in Motor Tasks
+DOI: https://doi.org/10.1111/ejn.70252
+Journal / year: European Journal of Neuroscience 2025
+File: 10.1111_ejn.70252.pdf (sha256 c68a197bb91fbb159fa5fc344c5bd8acff1df589ef95396b3be7b4c875d12c8e, 7399988 bytes)
+Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC12461139.1/PMC12461139.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC12461139.1/PMC12461139.1.pdf)
+Version: publishedVersion (PMC)
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC12461139.1/PMC12461139.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:31:03Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

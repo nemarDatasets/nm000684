@@ -1,0 +1,798 @@
+{
+ "cid": "osf:n4jqc",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/n4jqc",
+ "time": "2026-11-04T13:54:39Z",
+ "recordings": [
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20366,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "a706258bb9369be2",
+   "duration_s": 2002.0643892848366,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-01a/nirs/sub-01a_task-MotorImitation_nirs.snirf",
+   "size": 4042957
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20368,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "3acab84705d07f34",
+   "duration_s": 2002.2609977881546,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-01b/nirs/sub-01b_task-MotorImitation_nirs.snirf",
+   "size": 3970950
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20031,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "77376ac701a62bdb",
+   "duration_s": 1969.1324649791104,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-02a/nirs/sub-02a_task-MotorImitation_nirs.snirf",
+   "size": 3802299
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20032,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "1fe73246cdff1f53",
+   "duration_s": 1969.2307692307693,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-02b/nirs/sub-02b_task-MotorImitation_nirs.snirf",
+   "size": 3923483
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 21546,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "5345ac3c7fbaddef",
+   "duration_s": 2118.06340624232,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-03a/nirs/sub-03a_task-MotorImitation_nirs.snirf",
+   "size": 4245054
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 21545,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "375d5683d38feece",
+   "duration_s": 2117.9651019906614,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-03b/nirs/sub-03b_task-MotorImitation_nirs.snirf",
+   "size": 4202521
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19845,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "54ea6db065be5186",
+   "duration_s": 1950.847874170558,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-04a/nirs/sub-04a_task-MotorImitation_nirs.snirf",
+   "size": 3957195
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19845,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "ee1e9c4bd773f996",
+   "duration_s": 1950.847874170558,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-04b/nirs/sub-04b_task-MotorImitation_nirs.snirf",
+   "size": 3848237
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20438,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "6083bbe254d35245",
+   "duration_s": 2009.1422954042764,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-05a/nirs/sub-05a_task-MotorImitation_nirs.snirf",
+   "size": 4029121
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20440,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "580cec121734fd52",
+   "duration_s": 2009.3389039075942,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-05b/nirs/sub-05b_task-MotorImitation_nirs.snirf",
+   "size": 4085339
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19198,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "08c0eaacc746b5a3",
+   "duration_s": 1887.2450233472598,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 43,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-06a/nirs/sub-06a_task-MotorImitation_nirs.snirf",
+   "size": 3801217
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19198,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "43a132b798a4be18",
+   "duration_s": 1887.2450233472598,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-06b/nirs/sub-06b_task-MotorImitation_nirs.snirf",
+   "size": 3754289
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19635,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "b89a6db48378a27c",
+   "duration_s": 1930.2039813221922,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-07a/nirs/sub-07a_task-MotorImitation_nirs.snirf",
+   "size": 3871812
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19004,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "7dd96241a7229a0c",
+   "duration_s": 1868.1739985254362,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-08a/nirs/sub-08a_task-MotorImitation_nirs.snirf",
+   "size": 3813777
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19000,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "8ecb561cbbab84a7",
+   "duration_s": 1867.7807815188007,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-08b/nirs/sub-08b_task-MotorImitation_nirs.snirf",
+   "size": 3743417
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19162,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "4bf4b1b6635a34df",
+   "duration_s": 1883.7060702875401,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-09a/nirs/sub-09a_task-MotorImitation_nirs.snirf",
+   "size": 3804850
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 19164,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "f8aa4a4269a5b3cc",
+   "duration_s": 1883.9026787908579,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-09b/nirs/sub-09b_task-MotorImitation_nirs.snirf",
+   "size": 3759193
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20903,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "f056e6a28f8cd54d",
+   "duration_s": 2054.8537724256576,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "n_events": 44,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-10a/nirs/sub-10a_task-MotorImitation_nirs.snirf",
+   "size": 4137969
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 20902,
+   "n_series": 56,
+   "fs": 10.1725,
+   "fp": "9d10823d3dc64237",
+   "duration_s": 2054.7554681739985,
+   "n_pairs": 28,
+   "n_sources": 8,
+   "n_detectors": 15,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-10b/nirs/sub-10b_task-MotorImitation_nirs.snirf",
+   "size": 4108107
+  }
+ ],
+ "sidecars": [
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2001.8794999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-01a/nirs/sub-01a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2002.0760999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-01b/nirs/sub-01b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1968.9489999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-02a/nirs/sub-02a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1969.0472999999997,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-02b/nirs/sub-02b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2117.8734999999997,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-03a/nirs/sub-03a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2117.7752,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-03b/nirs/sub-03b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1950.6652,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-04a/nirs/sub-04a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1950.6652,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-04b/nirs/sub-04b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2008.9570999999999,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-05a/nirs/sub-05a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2009.1536999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-05b/nirs/sub-05b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1887.0650999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-06a/nirs/sub-06a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1887.0650999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-06b/nirs/sub-06b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1930.0221999999999,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-07a/nirs/sub-07a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1867.9949,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-08a/nirs/sub-08a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1867.6017,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-08b/nirs/sub-08b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1883.5262999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-09a/nirs/sub-09a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 1883.7228999999998,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-09b/nirs/sub-09b_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2054.6666,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-10a/nirs/sub-10a_task-MotorImitation_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172939979654121,
+   "RecordingDuration": 2054.5683,
+   "NIRSChannelCount": 56,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 15,
+   "Manufacturer": "SNIRF",
+   "TaskName": "MotorImitation",
+   "PowerLineFrequency": 50.0,
+   "EEGChannelCount": 0,
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/sub-10b/nirs/sub-10b_task-MotorImitation_nirs.json"
+  }
+ ],
+ "participants": [
+  {
+   "n": 19,
+   "ages": [],
+   "groups": {},
+   "path": "fNIRS_hyperscanning_dataset.zip!BIDS/participants.tsv"
+  }
+ ],
+ "channels_tsv": [],
+ "events_types": {
+  "11": 418,
+  "8": 209,
+  "9": 209,
+  "4": 95,
+  "5": 95,
+  "7": 95,
+  "6": 95,
+  "1": 36
+ },
+ "errors": [],
+ "exts": {
+  "tsv": 58,
+  "json": 40,
+  "snirf": 19,
+  "": 2
+ },
+ "n_files": 2,
+ "bytes": 68441930,
+ "n_entries": 119,
+ "bids_dirs": [
+  "nirs"
+ ],
+ "kind_counts": {
+  "readme": 3,
+  "participants": 1,
+  "generic": 38,
+  "events": 19,
+  "nirs_json": 19,
+  "snirf": 19
+ },
+ "state": "measured",
+ "seconds": 1.7,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

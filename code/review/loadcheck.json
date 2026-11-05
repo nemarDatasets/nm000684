@@ -1,0 +1,494 @@
+{
+ "id": "osf_n4jqc",
+ "n_files": 19,
+ "checked": 19,
+ "files": [
+  {
+   "file": "sub-01a/nirs/sub-01a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 20366,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13140625
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01b/nirs/sub-01b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 20368,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10568870999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02a/nirs/sub-02a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 20031,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.023143095000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02b/nirs/sub-02b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 20032,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1488887
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03a/nirs/sub-03a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 21546,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13976856
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03b/nirs/sub-03b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.17252604166667,
+   "n_times": 21545,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22633885999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04a/nirs/sub-04a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 19845,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27336453
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04b/nirs/sub-04b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 19845,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06699026
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05a/nirs/sub-05a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 20438,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0723885
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05b/nirs/sub-05b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 20440,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.051112075
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06a/nirs/sub-06a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 19198,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 65,
+   "annotations": 65,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12237215500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06b/nirs/sub-06b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 19198,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 65,
+   "annotations": 65,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.128405035
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07a/nirs/sub-07a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 19635,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.055513129999999994
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08a/nirs/sub-08a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 19004,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03221413
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08b/nirs/sub-08b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 19000,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10947464
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09a/nirs/sub-09a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 19162,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.241187235
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09b/nirs/sub-09b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 19164,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11496018499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10a/nirs/sub-10a_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 20903,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03944432
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10b/nirs/sub-10b_task-MotorImitation_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.17252604166667,
+   "n_times": 20902,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 66,
+   "annotations": 66,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07764879499999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1064
+ },
+ "sfreqs": [
+  10.172526041666666,
+  10.172526041666668,
+  10.17252604166667
+ ],
+ "annotations_total": 1252,
+ "verdict": "LOAD_OK",
+ "seconds": 23.7
+}

@@ -1,0 +1,26 @@
+{
+ "formats": [
+  "snirf"
+ ],
+ "subjects_expected": 19,
+ "subjects_evidence": "zip BIDS/ holds 19 sub-*/nirs/*_nirs.snirf (dyads 01-10, partners a/b; sub-07b absent); census measured 19",
+ "authors": [
+  "Shadaydeh, Maha",
+  "Nöring, Vanessa",
+  "Franz, Marcel",
+  "Chand, Tara",
+  "Croy, Ilona",
+  "Denzler, Joachim"
+ ],
+ "license": "CC-BY-4.0",
+ "paper_doi": "10.1111/ejn.70252",
+ "events_note": "Trigger codes in trial_type (from the source README): 1 = start of task block; 4 = finger tapping, actor person A; 5 = foot tapping, actor A; 6 = finger tapping, actor person B; 7 = foot tapping, actor B; 8 = rest, actor A; 9 = rest, actor B; 11 = baseline, added programmatically by the authors 20 s after each trigger 8 or 9. The value column is an index assigned at BIDS export, not the trigger code. The SNIRF files of partner b carry no stimulus groups and trigger 11 is in no SNIRF file: those events come only from the authors' events.tsv.",
+ "participants_note": [
+  "sub-NNa and sub-NNb are the two partners of dyad NN, recorded simultaneously (source README).",
+  "The source participants.tsv gives no age, sex or handedness per subject (all n/a)."
+ ],
+ "known_gaps": [
+  "The source README describes 10 dyads (20 participants), but the release contains 19 recordings: partner b of dyad 07 (sub-07b) is not included.",
+  "The paper reports 11 dyads (22 participants); the source README describes 10 dyads for this release."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "osf_n4jqc",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_n4jqc/bids",
+ "n_recordings": 19,
+ "n_read": 19,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 19,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 19
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "V": 1064
+   },
+   "units_snirf": {
+    "none": 1064
+   },
+   "median_channel_sd_p50": 0.0046574,
+   "median_channel_sd_range": [
+    0.00132542,
+    0.0156588
+   ],
+   "median_level_p50": 0.108064,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.1725": 19
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 3e-06,
+  "time_unit": {
+   "s": 19
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 19,
+  "events_total": 1252,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 3.9
+}
