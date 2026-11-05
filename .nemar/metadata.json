@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS hyperscanning during finger and foot tapping (Shadaydeh et al. 2025)",
+  "description": "This dataset contains fNIRS hyperscanning recordings from dyads performing finger and foot tapping in a motor imitation task. Two partners were recorded simultaneously with a NIRx system (760 and 850 nm), and the data are provided in BIDS-NIRS format with SNIRF files and event annotations. It supports analysis of directionality of interpersonal neural influence using information-theoretic causality methods.",
+  "methods_description": "Pairs of participants were recorded simultaneously with NIRx fNIRS at 760 and 850 nm during a motor imitation task. The task alternated blocks of finger tapping, foot tapping and rest between the two partners, with trigger-coded events. Optode positions are stored in template 3D coordinates. The data were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Shadaydeh, Maha": {
       "orcid": "0000-0001-6455-2400",
@@ -20,6 +25,29 @@
     },
     "Denzler, Joachim": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "Near-Infrared Spectroscopy"
+    },
+    {
+      "term": "motor imitation"
+    },
+    {
+      "term": "finger tapping"
+    },
+    {
+      "term": "foot tapping"
+    },
+    {
+      "term": "interpersonal neural synchrony"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/n4jqc",
@@ -42,48 +70,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS hyperscanning: Finger and foot tapping dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "70.31 MB (20 files)"
+    "143 MB (23 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from dyads performing finger and foot tapping motor imitation tasks. Data were acquired with a NIRx system at 760 and 850 nm from 19 participants, who were recorded simultaneously in pairs, and are provided in BIDS-NIRS (SNIRF) format. The data support analyses of directionality of interpersonal neural influence using information-theoretic causality methods.",
-  "methods_description": "Pairs of participants were recorded simultaneously with a NIRx fNIRS device (wavelengths 760 and 850 nm) during a motor imitation task. Task blocks involved finger tapping, foot tapping and rest, with one partner acting at a time, plus baseline periods. Optode positions are stored in template/MNI-like 3D coordinates.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "motor imitation"
-    },
-    {
-      "term": "finger tapping"
-    },
-    {
-      "term": "foot tapping"
-    },
-    {
-      "term": "interpersonal neural synchrony"
-    }
-  ],
-  "source_hash": "cf80ed5354644539678c8c0d75b9d2c5a94652f88ef38129fa4129da42937d25"
+  "source_hash": "46b0c52e52479c41d8affd395b14365355b0e458aed4e5b63ce744c24a086cba"
 }
