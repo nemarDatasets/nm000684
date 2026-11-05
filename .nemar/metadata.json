@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Shadaydeh, Maha": {
+      "orcid": "0000-0001-6455-2400",
+      "affiliations": [
+        {
+          "name": "Department of Mathematics and Computer Science Friedrich Schiller University Jena  Jena Germany"
+        }
+      ]
+    },
+    "Nöring, Vanessa": {
+      "orcid": "0009-0009-5853-8878"
+    },
+    "Franz, Marcel": {},
+    "Chand, Tara": {},
+    "Croy, Ilona": {
+      "orcid": "0000-0002-0361-5559"
+    },
+    "Denzler, Joachim": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/n4jqc",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/ejn.70252",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000684",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000684",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS hyperscanning: Finger and foot tapping dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "70.31 MB (20 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from dyads performing finger and foot tapping motor imitation tasks. Data were acquired with a NIRx system at 760 and 850 nm from 19 participants, who were recorded simultaneously in pairs, and are provided in BIDS-NIRS (SNIRF) format. The data support analyses of directionality of interpersonal neural influence using information-theoretic causality methods.",
+  "methods_description": "Pairs of participants were recorded simultaneously with a NIRx fNIRS device (wavelengths 760 and 850 nm) during a motor imitation task. Task blocks involved finger tapping, foot tapping and rest, with one partner acting at a time, plus baseline periods. Optode positions are stored in template/MNI-like 3D coordinates.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor imitation"
+    },
+    {
+      "term": "finger tapping"
+    },
+    {
+      "term": "foot tapping"
+    },
+    {
+      "term": "interpersonal neural synchrony"
+    }
+  ],
+  "source_hash": "cf80ed5354644539678c8c0d75b9d2c5a94652f88ef38129fa4129da42937d25"
+}
