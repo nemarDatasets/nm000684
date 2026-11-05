@@ -1,0 +1,18 @@
+{
+  "TaskName": "MotorImitation",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 2118.06,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "PowerLineFrequency": 50.0,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

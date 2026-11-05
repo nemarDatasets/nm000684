@@ -1,0 +1,59 @@
+# fNIRS hyperscanning: Finger and foot tapping dataset
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+fNIRS dataset for "Directionality of Interpersonal Neural Influence in Functional Near-Infrared Spectroscopy Hyperscanning: Feasibility of Information-Theoretic Causality Analysis in Motor Tasks" Shadaydeh, M., Noering, V., Franz, M., Chand, T., Croy, I., &amp; Denzler, J. (2025). Directionality of [...]
+
+## Source
+
+- Repository: osf (osf:n4jqc)
+- Dataset DOI: https://doi.org/10.17605/osf.io/n4jqc
+- URL: https://osf.io/n4jqc
+- Authors (from the source dataset description; the repository account list differs): Shadaydeh, Maha; Nöring, Vanessa; Franz, Marcel; Chand, Tara; Croy, Ilona; Denzler, Joachim
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1111/ejn.70252 (Directionality of Interpersonal Neural Influence in Functional Near‐Infrared Spectroscopy Hyperscanning: Feasibility of Information–Theoretic Causality Analysis in Motor Tasks) [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 19 of 19 selected (snirf files in the release); subjects: 19; total duration: 10.394 h.
+- fNIRS recording files found by the census, by format: {'snirf': 19}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'': 2}. They stay available from the source repository.
+- Tasks (BIDS task labels): MotorImitation.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type: channels.tsv type/units/status of 19 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+
+## Participants
+
+- participants.tsv lists the 19 converted subjects. Columns age, sex, hand, weight, height come from the source participants.tsv or the recording file headers (19 subjects).
+- sub-NNa and sub-NNb are the two partners of dyad NN, recorded simultaneously (source README).
+- The source participants.tsv gives no age, sex or handedness per subject (all n/a).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 19 of 19 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 1252 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- For 19 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- Trigger codes in trial_type (from the source README): 1 = start of task block; 4 = finger tapping, actor person A; 5 = foot tapping, actor A; 6 = finger tapping, actor person B; 7 = foot tapping, actor B; 8 = rest, actor A; 9 = rest, actor B; 11 = baseline, added programmatically by the authors 20 s after each trigger 8 or 9. The value column is an index assigned at BIDS export, not the trigger code. The SNIRF files of partner b carry no stimulus groups and trigger 11 is in no SNIRF file: those events come only from the authors' events.tsv.
+- Condition labels found by the census: 11; 8; 9; 4; 5; 6; 7; 1.
+
+## Known gaps
+
+- The source README describes 10 dyads (20 participants), but the release contains 19 recordings: partner b of dyad 07 (sub-07b) is not included..
+- The paper reports 11 dyads (22 participants); the source README describes 10 dyads for this release..
+

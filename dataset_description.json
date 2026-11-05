@@ -1,0 +1,34 @@
+{
+  "Name": "fNIRS hyperscanning: Finger and foot tapping dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Shadaydeh, Maha",
+    "Nöring, Vanessa",
+    "Franz, Marcel",
+    "Chand, Tara",
+    "Croy, Ilona",
+    "Denzler, Joachim"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/n4jqc",
+    "https://osf.io/n4jqc",
+    "https://doi.org/10.1111/ejn.70252"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "f39c2bb7ec",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/osf.io/n4jqc",
+      "URL": "https://osf.io/n4jqc"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.70252)."
+}
