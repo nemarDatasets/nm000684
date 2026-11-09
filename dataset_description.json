@@ -30,5 +30,8 @@
       "URL": "https://osf.io/n4jqc"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.70252)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.70252).",
+  "EthicsApprovals": [
+    "approved by the ethics review board of the Faculty of Social and Behavioral Sciences of the University of Jena (FSV 22/063)"
+  ]
 }
