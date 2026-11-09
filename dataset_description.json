@@ -33,5 +33,9 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.70252).",
   "EthicsApprovals": [
     "approved by the ethics review board of the Faculty of Social and Behavioral Sciences of the University of Jena (FSV 22/063)"
+  ],
+  "Funding": [
+    "Bundesministerium für Forschung, Technologie und Raumfahrt, 01EW2105",
+    "Deutsche Forschungsgemeinschaft, individual research grant SH 1682/1‐1"
   ]
 }

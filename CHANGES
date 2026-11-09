@@ -1,3 +1,7 @@
+1.0.3
+  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1111/ejn.70252) and the DataCite record of the source dataset (doi:10.17605/osf.io/n4jqc).
+
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 4411c43816c9; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.1111_ejn.70252.txt (CC-BY).
