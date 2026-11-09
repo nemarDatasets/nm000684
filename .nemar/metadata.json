@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning during finger and foot tapping (Shadaydeh et al. 2025)",
-  "description": "This dataset contains fNIRS hyperscanning recordings from dyads performing finger and foot tapping in a motor imitation task. Two partners were recorded simultaneously with a NIRx system (760 and 850 nm), and the data are provided in BIDS-NIRS format with SNIRF files and event annotations. It supports analysis of directionality of interpersonal neural influence using information-theoretic causality methods.",
-  "methods_description": "Pairs of participants were recorded simultaneously with NIRx fNIRS at 760 and 850 nm during a motor imitation task. The task alternated blocks of finger tapping, foot tapping and rest between the two partners, with trigger-coded events. Optode positions are stored in template 3D coordinates. The data were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from dyads of participants performing a motor imitation task involving finger and foot tapping. Data were acquired with an NIRx system at two wavelengths (760 and 850 nm) and are provided in BIDS-NIRS format (SNIRF) for 19 participants. It supports analysis of directionality of interpersonal neural influence using information-theoretic causality methods in motor tasks.",
+  "methods_description": "Pairs of participants were recorded simultaneously with NIRx NIRSport2 fNIRS devices (about 10.17 Hz sampling, 760 and 850 nm), with optodes over motor and premotor cortices and additional short-distance channels. Participants performed a dyadic movement imitation task (model/imitator) with finger and foot tapping, alternating with rest and baseline periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,6 @@
       "term": "hyperscanning"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
-    },
-    {
       "term": "motor imitation"
     },
     {
@@ -46,6 +43,11 @@
     },
     {
       "term": "interpersonal neural synchrony"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,5 +92,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "46b0c52e52479c41d8affd395b14365355b0e458aed4e5b63ce744c24a086cba"
+  "source_hash": "73fb59200105ba07af23e696fe777623f75062b0deab68727d99e5c35d716eb0"
 }
