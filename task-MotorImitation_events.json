@@ -8,7 +8,17 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "1": "start of task block",
+      "4": "finger tapping, actor person A",
+      "5": "foot tapping, actor person A",
+      "6": "finger tapping, actor person B",
+      "7": "foot tapping, actor person B",
+      "8": "rest, actor person A",
+      "9": "rest, actor person B",
+      "11": "baseline"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

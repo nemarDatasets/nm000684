@@ -1,3 +1,9 @@
+1.0.4
+  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - derivatives/fnirs-montage/: fNIRS montage derivative added (45 text file(s), checked against its MANIFEST.sha256 and the montage QA).
+  - 1 events.json file(s): Levels of the "trial_type" column added (8 code(s)); existing Levels kept.
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+
 1.0.3
   - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1111/ejn.70252) and the DataCite record of the source dataset (doi:10.17605/osf.io/n4jqc).

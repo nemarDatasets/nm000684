@@ -1,0 +1,164 @@
+{
+ "base": "0e20464c06d512f7fb6ad07bb842be8f72a726a4",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "C": {
+   "base": "0e20464c06d512f7fb6ad07bb842be8f72a726a4",
+   "json_sha256": "427e309dc26ef52f72ee0d15b1cc58189a041acb275b7e801dd5b598464dac00",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000684.json",
+   "ready_sha256": "781ebcddbf26a2f82a291f707aed932e015711666a78fbe861f2c5903421ff57"
+  },
+  "D": {
+   "base_commit": "0e20464c06d512f7fb6ad07bb842be8f72a726a4",
+   "code_manifest_sha256": "28b6267c88a7b39c0d1e2c96de4f2638ed694a326530701e6ade89eac4a8452f",
+   "code_version": "geomd0_v14",
+   "files_sha256": {
+    "derivatives/fnirs-montage/README.md": "b9c8acdeedacb598c6ea430d391d6d7b09b5e9f9f03ee537b716f28449ebde1a",
+    "derivatives/fnirs-montage/dataset_description.json": "3e5c7a315f730e37b138fd9d6847cf9921dba37e606ba31740737300db62b34f",
+    "derivatives/fnirs-montage/montage_recordings.tsv": "a4960bc9c4b2bc3e1bd0b717a22ae044ea566d97d75c5cd2c26c60769de2f1c7",
+    "derivatives/fnirs-montage/montages.tsv": "916af04af1ddea0f3f42f81043fc666091bcfd4298471216e6f7dcbec8fd037a",
+    "derivatives/fnirs-montage/montages/channels.json": "33efcf22dc143beb3e39cd2647eda9b18ed7bd642355bd5804f48c0ef6ce3dbc",
+    "derivatives/fnirs-montage/montages/m0b1d123e2f7f773d_channels.tsv": "7b8d6174304473d5fb23d845fc603fc343be64d531dd5f5a186c7a50103220fc",
+    "derivatives/fnirs-montage/montages/m0b1d123e2f7f773d_optodes.tsv": "bbb739d291b645ff5df7f237289aacf6697c50d8e58c98807766c29329004a9b",
+    "derivatives/fnirs-montage/sub-01a/nirs/sub-01a_space-fsaverage_coordsystem.json": "4d696b52e5c7d07186c97fc4d252083080a9df7d78c3e1e0918d37f530d3b014",
+    "derivatives/fnirs-montage/sub-01a/nirs/sub-01a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-01b/nirs/sub-01b_space-fsaverage_coordsystem.json": "37dea97390e40c255b3d2c772f868b331f9f8236664b2a1659775782bdf0e414",
+    "derivatives/fnirs-montage/sub-01b/nirs/sub-01b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-02a/nirs/sub-02a_space-fsaverage_coordsystem.json": "28bc243def68eb6cc3b873808540e01fe7f93eb51be8ba35186682e190eb9b45",
+    "derivatives/fnirs-montage/sub-02a/nirs/sub-02a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-02b/nirs/sub-02b_space-fsaverage_coordsystem.json": "177c53c95660d3365833d532ad4b95a3378b6f59e05dec9535e7bf296675a509",
+    "derivatives/fnirs-montage/sub-02b/nirs/sub-02b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-03a/nirs/sub-03a_space-fsaverage_coordsystem.json": "cfc17afaedd62428784a7e5cf4309fefcb8313154140d1edb05bb0de384d48ab",
+    "derivatives/fnirs-montage/sub-03a/nirs/sub-03a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-03b/nirs/sub-03b_space-fsaverage_coordsystem.json": "dc8f9f09745eb0e4b8cb3a454e64062b28b4f74636cf172a0d659ab6dc83b2dd",
+    "derivatives/fnirs-montage/sub-03b/nirs/sub-03b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-04a/nirs/sub-04a_space-fsaverage_coordsystem.json": "e7c59c538d2da8e574820b98c4c415388a87825aa8292d48a182378459b5c366",
+    "derivatives/fnirs-montage/sub-04a/nirs/sub-04a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-04b/nirs/sub-04b_space-fsaverage_coordsystem.json": "292f73fe50b72d246e365b6648f9f4f3758390b7befbf45d04871f1f70e83db9",
+    "derivatives/fnirs-montage/sub-04b/nirs/sub-04b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-05a/nirs/sub-05a_space-fsaverage_coordsystem.json": "a7f4d4db7f65fa061e76f2d4983232f934ed2dc1d158290b51a416687d87b283",
+    "derivatives/fnirs-montage/sub-05a/nirs/sub-05a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-05b/nirs/sub-05b_space-fsaverage_coordsystem.json": "6b3adc7a3e2a0f5ee916b16887fad5512c5d8010adcf3a602e0758484ff548b1",
+    "derivatives/fnirs-montage/sub-05b/nirs/sub-05b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-06a/nirs/sub-06a_space-fsaverage_coordsystem.json": "abc344f0576a18cbfa53153f3d1be0ddcd5629f74332b712d0e910d9e0ec622f",
+    "derivatives/fnirs-montage/sub-06a/nirs/sub-06a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-06b/nirs/sub-06b_space-fsaverage_coordsystem.json": "cb59aef50abe10c0c7d3c421373104aff45f57c58f28189a82786d9d1773130e",
+    "derivatives/fnirs-montage/sub-06b/nirs/sub-06b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-07a/nirs/sub-07a_space-fsaverage_coordsystem.json": "0b08f52804d2441e6171d88913d1062c387cdd55ba1dd0c72f1f73645059d8c2",
+    "derivatives/fnirs-montage/sub-07a/nirs/sub-07a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-08a/nirs/sub-08a_space-fsaverage_coordsystem.json": "61201449a9062915645aaced75ad1d6056221e55cca595e1df5897c72cbf0d41",
+    "derivatives/fnirs-montage/sub-08a/nirs/sub-08a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-08b/nirs/sub-08b_space-fsaverage_coordsystem.json": "4332c12eb37c77085e0e310c6822f7b90efebc4aaa8d917a807d202b0c738194",
+    "derivatives/fnirs-montage/sub-08b/nirs/sub-08b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-09a/nirs/sub-09a_space-fsaverage_coordsystem.json": "e755ce9605fcf7ee71a64e2f0886f237662eafcb15e4ee549ab342ea28bc5ba0",
+    "derivatives/fnirs-montage/sub-09a/nirs/sub-09a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-09b/nirs/sub-09b_space-fsaverage_coordsystem.json": "6cd26510f000310daadebeb0f453802b8ea506cf86c426746d451f97f2091b95",
+    "derivatives/fnirs-montage/sub-09b/nirs/sub-09b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-10a/nirs/sub-10a_space-fsaverage_coordsystem.json": "57b39bbfde51d54518cacd9bc657f2f63598633f397b27d9a057ab67963a517f",
+    "derivatives/fnirs-montage/sub-10a/nirs/sub-10a_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5",
+    "derivatives/fnirs-montage/sub-10b/nirs/sub-10b_space-fsaverage_coordsystem.json": "a3c43e90bbb56af4370d69fb3d6b1bb1163d01b22fcc04e88e9f92ab65e88807",
+    "derivatives/fnirs-montage/sub-10b/nirs/sub-10b_space-fsaverage_optodes.tsv": "eb26cf38c52673e5e9a926160dbce303e5fb21680423c15ad97e03300225b6e5"
+   },
+   "manifest_sha256": "fd6e2d3c691151d98a3d90654f9c6099830b9a6fbd863ff3f304343e64c14017",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000684",
+   "qa": {
+    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
+    "state": "pass"
+   },
+   "ready_sha256": "4f967fb6f3b36e97d9d4d5560cde58120ef4df2468047b3dfc55b6018ddf4649"
+  }
+ },
+ "payloads_added": [
+  "D",
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 8,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "1",
+     "quote": "| 1 | Start of task block |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "4",
+     "quote": "| 4 | Finger tapping (Actor = Person A) |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "5",
+     "quote": "| 5 | Foot tapping (Actor = Person A) |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "6",
+     "quote": "| 6 | Finger tapping (Actor = Person B) |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "7",
+     "quote": "| 7 | Foot tapping (Actor = Person B) |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "8",
+     "quote": "| 8 | Rest (Actor = Person A) |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "9",
+     "quote": "| 9 | Rest (Actor = Person B) |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "11",
+     "quote": "| 11 | Baseline |",
+     "source": "sourcedata/osf_n4jqc/README"
+    },
+    {
+     "code": "11",
+     "quote": "Note: Trigger `11` was added programmatically, occurring 20 seconds after either trigger 8 or 9, to mark the baseline",
+     "source": "sourcedata/osf_n4jqc/README"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "task-MotorImitation_events.json"
+   ],
+   "n_levels": 8,
+   "payload_base": "0e20464c06d512f7fb6ad07bb842be8f72a726a4",
+   "per_file": [
+    {
+     "codes_added": 8,
+     "file": "task-MotorImitation_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": []
+  },
+  "D": {
+   "base_commit": "0e20464c06d512f7fb6ad07bb842be8f72a726a4",
+   "bytes": 60642,
+   "code_version": "geomd0_v14",
+   "n_files": 45,
+   "qa": {
+    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
+    "state": "pass"
+   },
+   "status": "added",
+   "tiers_written": [
+    "T2"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
