@@ -2,7 +2,7 @@
 
 - Paper: Maha Shadaydeh (first author) (2025). Directionality of Interpersonal Neural Influence in Functional Near‐Infrared Spectroscopy Hyperscanning: Feasibility of Information–Theoretic Causality Analysis in Motor Tasks. European Journal of Neuroscience. https://doi.org/10.1111/ejn.70252
 - Association: confirmed (data statement: OSF record: 'fNIRS dataset for' this article (full citation to Eur J Neurosci 62(6) e70252) / deposit ReferencesAndLinks https://doi.org/10.1760 [...]; N: 22 participants in 11 dyads recorded; 10 dyads with good data quality analysed / deposit 19 sub-* folders, one person per SNIRF (README: source describes 10 [...]; task: dyadic movement imitation (Model / Imitator; finger and foot tapping videos) / deposit TaskName MotorImitation (19); device: NIRx NIRSport2, 10.17 Hz, 8 emitters x 7 detectors per participant plus 8 short-distance channels / deposit NIRx, 10.1725 Hz, 8 sources, 15 detectors (7 [...]; authors: Shadaydeh M, Nöring V, Franz M, Chand T, Croy I, Denzler J (Eur J Neurosci 2025) / deposit Authors: the same six (OSF record creators)).
-- Match made by the facts lane against commit 4411c43816c9204f86835e3df701b37d43e3f872; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 4411c43816c9 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
