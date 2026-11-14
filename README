@@ -1,4 +1,6 @@
-# fNIRS hyperscanning during finger and foot tapping (Shadaydeh et al. 2025)
+# fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1111%2Fejn.70252-blue)](https://doi.org/10.1111/ejn.70252)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
