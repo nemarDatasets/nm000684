@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS hyperscanning during finger and foot tapping (Shadaydeh et al. 2025)",
-  "description": "This dataset contains fNIRS hyperscanning recordings from dyads of participants performing a motor imitation task involving finger and foot tapping. Data were acquired with a NIRx system (760 and 850 nm) and converted to BIDS-NIRS in SNIRF format, comprising 19 recordings with 1252 task events. It supports analysis of directional interpersonal neural influence using information-theoretic causality methods in motor tasks.",
-  "methods_description": "Pairs of participants were recorded simultaneously with NIRx NIRSport2 fNIRS devices at about 10.17 Hz, with 760 and 850 nm wavelengths and short-distance channels, over motor and premotor cortices. In a dyadic movement imitation task, a model and an imitator performed finger and foot tapping videos interleaved with rest blocks.",
+  "title": "fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)",
+  "description": "This dataset contains fNIRS hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. Partners alternated between model and imitator roles while recorded simultaneously with NIRx NIRSport2 systems. The data were collected to study the directionality of interpersonal neural influence using information-theoretic causality analysis, and are provided in BIDS-NIRS format (SNIRF) with event annotations.",
+  "methods_description": "Pairs of participants were recorded simultaneously with NIRx NIRSport2 devices (about 10.17 Hz, wavelengths 760 and 850 nm), using 8 sources and 7 detectors per participant plus 8 short-distance channels. Participants imitated finger and foot tapping shown in videos, with Model and Imitator roles. Task blocks, tapping conditions, rest and baseline periods are marked by trigger events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,13 +36,13 @@
       "term": "motor imitation"
     },
     {
+      "term": "interpersonal neural synchrony"
+    },
+    {
       "term": "finger tapping"
     },
     {
       "term": "foot tapping"
-    },
-    {
-      "term": "interpersonal neural influence"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -72,6 +72,19 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft, individual research grant SH 1682/1‐1"
+    },
+    {
+      "funder_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+      "award_number": "01EW2105"
+    },
+    {
+      "funder_name": "Deutsche Forschungsgemeinschaft",
+      "award_number": "SH 1682/1-1"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -92,18 +105,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft, individual research grant SH 1682/1‐1"
-    },
-    {
-      "funder_name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
-      "award_number": "01EW2105"
-    },
-    {
-      "funder_name": "Deutsche Forschungsgemeinschaft",
-      "award_number": "SH 1682/1-1"
-    }
-  ],
-  "source_hash": "318512e16aa931c1cf338d84693163082d51469eecc2d2a3eed89ce1eee9f905"
+  "source_hash": "c58612d09615f27bc2a6df0424d361ae3ef61ea2ce766956069e54e114d470f2"
 }
