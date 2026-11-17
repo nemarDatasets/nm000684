@@ -1,3 +1,6 @@
+1.0.7
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.6
   - Name changed to "fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)" (was "fNIRS hyperscanning during finger and foot tapping (Shadaydeh et al. 2025)"); README title updated to match
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
