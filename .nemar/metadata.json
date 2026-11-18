@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from healthy adult dyads performing a motor imitation task involving finger and foot tapping. Partners were recorded simultaneously with NIRx NIRSport2 systems at two wavelengths (760 and 850 nm). The data support analysis of directional interpersonal neural influence using information-theoretic causality methods. Recordings are provided in BIDS-NIRS format (SNIRF) with event annotations for task blocks, tapping conditions and rest.",
-  "methods_description": "Pairs of participants were recorded simultaneously with NIRx NIRSport2 systems (about 10.17 Hz, 760 and 850 nm), with 8 sources and 7 detectors per participant plus 8 short-distance channels, covering bilateral primary motor and premotor cortex. In a dyadic imitation task, a Model and an Imitator performed finger and foot tapping, with rest and baseline periods marked by trigger codes.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. Data were acquired with NIRx NIRSport2 devices at two wavelengths (760 and 850 nm) and converted to BIDS-NIRS (SNIRF). The recordings were used to study the directionality of interpersonal neural influence with information-theoretic causality analysis over motor-related cortical regions.",
+  "methods_description": "Two partners per dyad were recorded simultaneously with NIRx NIRSport2 systems (about 10.17 Hz, 760 and 850 nm), with 8 sources and 7 detectors per participant plus 8 short-distance channels. The participants alternated between acting as model and imitator while watching finger and foot tapping videos, with rest and baseline periods. Optodes were placed over the left and right primary motor and premotor cortices.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,13 +36,13 @@
       "term": "motor imitation"
     },
     {
-      "term": "interpersonal neural synchrony"
-    },
-    {
       "term": "finger tapping"
     },
     {
       "term": "foot tapping"
+    },
+    {
+      "term": "interpersonal neural synchrony"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -105,5 +105,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "c7caaa434c5aaebbefe63e507e4d218ec892ed8a5bade2887d42a56eb46d653f"
+  "source_hash": "f43dcf58af0474944a6af22c60e53b9acab106260bb80f32536d6e4a83d29073"
 }
