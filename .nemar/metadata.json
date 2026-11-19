@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)",
-  "description": "This dataset contains fNIRS hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. Data were acquired simultaneously from both partners with a NIRx system, targeting bilateral primary motor and premotor cortices. It supports analysis of directional interpersonal neural influence using information-theoretic causality methods. The data are provided in BIDS-NIRS format (SNIRF) for 19 participants.",
-  "methods_description": "Two partners were recorded simultaneously with NIRx NIRSport2 systems (760 and 850 nm, about 10.17 Hz) while performing a dyadic imitation task in which a model and an imitator performed finger and foot tapping, with rest and baseline periods. Each participant had 8 sources and 7 detectors plus 8 short-distance channels, with event triggers marking task blocks, tapping conditions and rest.",
+  "description": "This dataset contains simultaneous fNIRS hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. One partner acts as model and the other as imitator while following tapping videos. Recordings were made with NIRx NIRSport2 systems (760 and 850 nm) and are provided in BIDS-NIRS format as SNIRF files. The data support analysis of directional interpersonal neural influence using information-theoretic causality measures.",
+  "methods_description": "Pairs of participants were recorded simultaneously with NIRx NIRSport2 devices at about 10.17 Hz, using 8 sources and several detectors per participant plus short-distance channels, over bilateral motor and premotor cortex. Participants performed a dyadic imitation task (Model/Imitator) with finger and foot tapping blocks, rest, and baseline periods, marked by trigger codes.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,6 +33,9 @@
       "term": "hyperscanning"
     },
     {
+      "term": "interpersonal neural synchrony"
+    },
+    {
       "term": "motor imitation"
     },
     {
@@ -40,9 +43,6 @@
     },
     {
       "term": "foot tapping"
-    },
-    {
-      "term": "interpersonal neural synchrony"
     },
     {
       "term": "Motor Cortex",
@@ -105,5 +105,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "a286e1a0fb020ae607e65d31da3afcf2d3c9625de913de0137e4da0698bd0392"
+  "source_hash": "ebffd47022004163318dd9fe97d210a1249b3c7aae965750f04037b4fe7f167b"
 }
