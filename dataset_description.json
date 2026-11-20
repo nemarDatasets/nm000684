@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)",
+  "Name": "fNIRS hyperscanning: Finger and foot tapping dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
