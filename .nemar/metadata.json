@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)",
-  "description": "This dataset contains simultaneous fNIRS hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. One partner acts as model and the other as imitator while following tapping videos. Recordings were made with NIRx NIRSport2 systems (760 and 850 nm) and are provided in BIDS-NIRS format as SNIRF files. The data support analysis of directional interpersonal neural influence using information-theoretic causality measures.",
-  "methods_description": "Pairs of participants were recorded simultaneously with NIRx NIRSport2 devices at about 10.17 Hz, using 8 sources and several detectors per participant plus short-distance channels, over bilateral motor and premotor cortex. Participants performed a dyadic imitation task (Model/Imitator) with finger and foot tapping blocks, rest, and baseline periods, marked by trigger codes.",
+  "title": "fNIRS hyperscanning: Finger and foot tapping dataset",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from healthy adult dyads who imitated finger and foot tapping. Two partners were recorded simultaneously with NIRx devices (760 and 850 nm) while alternating between model and imitator roles. It supports analysis of directionality of interpersonal neural influence in motor tasks, using information-theoretic causality methods. Data are provided in BIDS-NIRS format (SNIRF) for 19 participants.",
+  "methods_description": "Dyads were recorded simultaneously with NIRx NIRSport2 systems (about 10.17 Hz, wavelengths 760 and 850 nm), with 8 sources and 7 detectors per participant plus short-distance channels, over motor and premotor cortices. In the task (MotorImitation), participants imitated finger and foot tapping shown in videos, with rest and baseline periods. Events are coded by trigger values for task blocks, tapping type, actor and rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,6 @@
       "term": "hyperscanning"
     },
     {
-      "term": "interpersonal neural synchrony"
-    },
-    {
       "term": "motor imitation"
     },
     {
@@ -45,9 +42,12 @@
       "term": "foot tapping"
     },
     {
-      "term": "Motor Cortex",
+      "term": "interpersonal neural synchrony"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -103,7 +103,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "ebffd47022004163318dd9fe97d210a1249b3c7aae965750f04037b4fe7f167b"
+  "source_hash": "1d9445991b86f503b780f1646a2e29bf0c3035f3eba80889e09032e21b096868"
 }
