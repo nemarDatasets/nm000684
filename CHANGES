@@ -1,3 +1,7 @@
+1.0.13 2026-11-29
+  - README title set to the dataset Name "fNIRS hyperscanning: Finger and foot tapping dataset" (it was "fNIRS hyperscanning during imitation of finger and foot tapping in healthy adult dyads (Shadaydeh et al. 2025)").
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-29
   - SNIRF metadata scrubbed in 19 BIDS recording(s): MeasurementDate set to 1 January of the recording year (38 tag(s) over tree and archives). Signal data unchanged.
   - sourcedata/osf_n4jqc/fNIRS_hyperscanning_dataset.zip: rewritten; 19 SNIRF file(s) with MeasurementDate set to 1 January. Other entries unchanged.
