@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning: Finger and foot tapping dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from healthy adult dyads who imitated finger and foot tapping. Two partners were recorded simultaneously with NIRx devices (760 and 850 nm) while alternating between model and imitator roles. It supports analysis of directionality of interpersonal neural influence in motor tasks, using information-theoretic causality methods. Data are provided in BIDS-NIRS format (SNIRF) for 19 participants.",
-  "methods_description": "Dyads were recorded simultaneously with NIRx NIRSport2 systems (about 10.17 Hz, wavelengths 760 and 850 nm), with 8 sources and 7 detectors per participant plus short-distance channels, over motor and premotor cortices. In the task (MotorImitation), participants imitated finger and foot tapping shown in videos, with rest and baseline periods. Events are coded by trigger values for task blocks, tapping type, actor and rest.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from healthy adult dyads who imitated finger and foot tapping. Partners were recorded simultaneously with NIRx devices at 760 and 850 nm over motor and premotor regions. The data support analysis of directionality of interpersonal neural influence using information-theoretic causality in motor tasks. The release is converted to BIDS-NIRS (SNIRF) and contains 19 recordings, one per participant.",
+  "methods_description": "Dyads were recorded simultaneously with NIRx NIRSport2 systems (about 10.17 Hz, wavelengths 760 and 850 nm) during a dyadic movement imitation task. In this task a model and an imitator performed finger and foot tapping, with rest and baseline periods. Each participant had 8 sources, 7 detectors and 8 short-distance channels. Events were coded as triggers for task blocks, tapping type, actor and rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -91,13 +91,11 @@
     "nirs"
   ],
   "sizes": [
-    "143 MB (23 files)"
+    "176 MB (32 files)"
   ],
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -106,5 +104,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "1d9445991b86f503b780f1646a2e29bf0c3035f3eba80889e09032e21b096868"
+  "source_hash": "33de50131453d40969f39661c848c6eded87c2761df259fc412f3c384ac3e94b"
 }
