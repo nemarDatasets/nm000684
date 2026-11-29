@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning: Finger and foot tapping dataset",
-  "description": "This dataset contains fNIRS hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. Two partners were recorded simultaneously with NIRx devices at 760 and 850 nm, and the data are provided in BIDS-NIRS (SNIRF) format with event annotations. It supports analysis of directionality of interpersonal neural influence using information-theoretic causality in motor tasks.",
-  "methods_description": "Pairs of participants were recorded simultaneously with NIRx NIRSport2 systems (about 10.17 Hz, wavelengths 760 and 850 nm, 8 sources and 7 detectors per participant plus 8 short-distance channels) over motor and premotor cortices. In the MotorImitation task, one partner (model) and the other (imitator) alternated finger and foot tapping blocks with rest and baseline periods.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. Recordings were made simultaneously from two partners with NIRx NIRSport2 devices (760 and 850 nm) and are provided in BIDS-NIRS format as SNIRF files. The data support analysis of directionality of interpersonal neural influence using information-theoretic causality methods.",
+  "methods_description": "Two partners were recorded simultaneously with NIRx NIRSport2 systems at about 10.17 Hz, using 8 sources and 7 detectors per participant plus 8 short-distance channels over motor and premotor cortices. Participants imitated finger and foot tapping videos in a model/imitator paradigm with task blocks, rest and baseline periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,13 +36,13 @@
       "term": "motor imitation"
     },
     {
-      "term": "interpersonal neural synchrony"
-    },
-    {
       "term": "finger tapping"
     },
     {
       "term": "foot tapping"
+    },
+    {
+      "term": "interpersonal neural synchrony"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -104,5 +104,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "33de50131453d40969f39661c848c6eded87c2761df259fc412f3c384ac3e94b"
+  "source_hash": "395fdcb918fa02bbba12241ca6316bdc5b5d7c06548ba4ac4231f935eeab3c87"
 }
