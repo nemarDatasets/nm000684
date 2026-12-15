@@ -1,3 +1,6 @@
+1.0.15 2026-12-15
+  - Verified BIDS metadata and updated CHANGES date for publication.
+
 1.0.14 2026-11-30
   - README: measurement date described (MeasurementDate = 1 January of the recording year, MeasurementTime as released; the archive copies were rewritten the same way), and the subject mapping clarified: every BIDS label equals the source participant code, and sourcedata/subject_map.tsv lists them.
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.

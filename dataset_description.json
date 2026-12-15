@@ -5,7 +5,7 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Shadaydeh, Maha",
-    "Nöring, Vanessa",
+    "N\u00f6ring, Vanessa",
     "Franz, Marcel",
     "Chand, Tara",
     "Croy, Ilona",
@@ -35,9 +35,9 @@
     "approved by the ethics review board of the Faculty of Social and Behavioral Sciences of the University of Jena (FSV 22/063)"
   ],
   "Funding": [
-    "Bundesministerium für Forschung, Technologie und Raumfahrt, 01EW2105",
-    "Deutsche Forschungsgemeinschaft, individual research grant SH 1682/1‐1"
+    "Bundesministerium f\u00fcr Forschung, Technologie und Raumfahrt, 01EW2105",
+    "Deutsche Forschungsgemeinschaft, individual research grant SH 1682/1\u20101"
   ],
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "DatasetDOI": "10.82901/nemar.nm000684"
 }
