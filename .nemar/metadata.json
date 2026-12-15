@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS hyperscanning: Finger and foot tapping dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from healthy adult dyads performing a motor imitation task with finger and foot tapping. Two partners were recorded simultaneously with NIRx devices at 760 and 850 nm, and the data are provided in BIDS-NIRS (SNIRF) format with event annotations. It supports analysis of interpersonal neural influence and directionality in motor tasks.",
-  "methods_description": "Dyads were recorded simultaneously with NIRx fNIRS systems (wavelengths 760 and 850 nm, about 10.17 Hz sampling) while one partner modelled and the other imitated finger and foot tapping videos. Events include task blocks, tapping conditions for each actor, rest, and baseline periods. Recordings were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from healthy adult dyads performing a dyadic motor imitation task involving finger and foot tapping. Two partners were recorded simultaneously with NIRx devices at 760 and 850 nm, and the data are provided in BIDS-NIRS (SNIRF) format for 19 participants. It supports analyses of interpersonal neural influence and directionality in motor tasks.",
+  "methods_description": "Dyads were recorded simultaneously with a NIRx NIRSport2 system (wavelengths 760 and 850 nm, about 10.17 Hz) during a motor imitation task in which one partner modelled and the other imitated finger and foot tapping videos, with rest and baseline periods. Each participant had 8 sources and 7 detectors plus short-distance channels. Recordings were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,5 +104,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "ed8eefca1a9e30c35e075dc8cfc338b9f8b0f19e57655cb2848745882e24211d"
+  "source_hash": "a75345f2f073352f9ad2cc8411c8070784ff7b8107d70818530c553433ec1bfb"
 }
